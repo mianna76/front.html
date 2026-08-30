@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My HTML5 Website</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 30px;
+            background: #0A2943;
+            font-family: Arial, sans-serif;
+            color: #222;
+	    font-family: "Georgia", Arial;
+        }
+
+        .website {
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        /* HEADER */
+        header {
+            background: #A4B2BA;
+            border: 4px solid white;
+            border-radius: 12px;
+            padding: 28px;
+            text-align: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.15);
+        }
+
+        header h1 {
+            margin: 0 0 8px;
+            font-size: 36px;
+        }
+
+        header p {
+            margin: 0;
+            font-size: 17px;
+            font-style: italic;
+        }
+
+        /* ARTICLE + ASIDE */
+        .content {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 12px;
+            margin-top: 12px;
+        }
+
+        /* ARTICLE */
+        article {
+            background: #A4B2BA;
+            border: 4px solid white;
+            border-radius: 12px;
+            padding: 12px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.15);
+        }
+
+        article > h2 {
+            text-align: center;
+            margin: 8px 0 12px;
+        }
+
+	article > p {
+		align-items: center;
+	}
+
+        /* SECTIONS */
+        section {
+            background: #576E7D;
+            border: 4px solid white;
+            border-radius: 12px;
+            padding: 22px;
+            margin-bottom: 12px;
+        }
+
+        section:last-child {
+            margin-bottom: 0;
+        }
+
+        section h2 {
+            margin-top: 0;
+            text-align: center;
+        }
+
+        section p {
+            line-height: 1.6;
+	    align-items: center;
+        }
+	
+	section p2 {
+		text-align: center;
+	}
+
+        /* ASIDE */
+        aside {
+            background: #A4B2BA;
+            border: 4px solid white;
+            border-radius: 12px;
+            padding: 24px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.15);
+        }
+
+        aside h2 {
+            text-align: center;
+            margin-top: 0;
+        }
+
+        aside p {
+            line-height: 1.6;
+	    align-items: center;
+        }
+
+        aside ul {
+            line-height: 2;
+            padding-left: 25px;
+        }
+
+	nav a {
+		display: block;
+		margin: 7px 0;
+		padding: 12px;	
+		border: 3px groove ;
+		border-radius: 10px;s
+		background: #576E7D;
+		color: #EDE3E4;
+		box-shadow: inset 0 1px rgba(255,255,255,.9);
+		text-align: center;
+	}
+
+
+	.profile-image img {
+		width: 100%;
+		height: 100%;
+		display: block;
+		object-fit: cover;
+
+	}
+
+	.menu-items img {
+		width: 30%;
+		height: 30%;
+		align-items: center;
+		padded: 3px;
+	}
+	
+        /* FOOTER */
+        footer {
+            background: #A4B2BA;
+            border: 4px solid white;
+            border-radius: 12px;
+            padding: 20px;
+            margin-top: 12px;
+            text-align: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.15);
+        }
+
+        footer p {
+            margin: 5px;
+        }
+
+        /* MOBILE */
+        @media (max-width: 700px) {
+            body {
+                padding: 15px;
+            }
+
+            .content {
+                grid-template-columns: 1fr;
+            }
+
+            header h1 {
+                font-size: 28px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="website">
+
+
+    <!-- HEADER -->
+    <header>
+        <h1>Bei's web corner</h1>
+        <p>A Library of Me</p>
+    </header>
+
+    <!-- ARTICLE AND ASIDE -->
+    <div class="content">
+
+        <!-- ARTICLE -->
+        <article>
+
+            <h2>Get to know me!</h2>
+
+            <!-- SECTION 1 -->
+            <section>
+                
+		<h1>My Yummerz!!!!</h1>
+	
+		<p>Okay now..,, this is for my favs hehehe</p>		
+
+            </section>
+
+            <!-- SECTION 2 -->
+            <section>
+                
+		 <h2>⋆⑅˚₊Jujutsu Kaisen⋆⑅˚₊</h2>
+
+            <p>
+                <img src="sources-pics/NANAMI.png" style="width:100px;">
+                <img src="sources-pics/sukuna.png" style="width:100px;">
+                
+            </p>
+
+            <h2>⋆⑅˚₊Genshin Impact⋆⑅˚₊</h2>
+
+            <p>
+                <img src="sources-pics/arle.png" style="width:100px;">
+                <img src="sources-pics/neuvi.png" style="width:100px;">
+                <img src="sources-pics/varka.png" style="width:100px;">
+                <img src="sources-pics/capitano.png" style="width:100px;">
+            </p>
+
+            <h2>⋆⑅˚₊Haikyuu!!⋆⑅˚₊</h2>
+            
+            <p>
+                <img src="sources-pics/daichi.png" style="width:100px;">
+                <img src="sources-pics/ushijima.png" style="width:100px;">
+                <img src="sources-pics/aone.png"style="width:100px;">
+            </p>
+
+            <h2>⋆⑅˚₊MCU⋆⑅˚₊</h2>
+            
+            <p>
+                <img src="sources-pics/dr.strange.png" style="width:100px;">
+                <img src="sources-pics/cap.png" style="width:100px;">
+                <img src="sources-pics/ohara.png" style="width:100px;">
+                <img src="sources-pics/widow.png" style="width:100px;">
+            </p>
+
+            <h2>⋆⑅˚₊Dorohedoro⋆⑅˚₊</h2>
+            <p>
+                <img src="sources-pics/noi.png" style="width:100px;">
+                <img src="sources-pics/shin.png" style="width:100px;">
+                <img src="sources-pics/kasukabe.png" style="width:150px;">
+            </p>
+
+            <h2>⋆⑅˚₊Arcane⋆⑅˚₊</h2>
+            <p>
+                <img src="sources-pics/sevika.png" style="width:100px;">
+            </p>
+
+            <h2>⋆⑅˚₊DC⋆⑅˚₊</h2>
+            <p>
+                <img src="sources-pics/wonderwoman.png" style="width:100px;">
+                <img src="sources-pics/superman.png" style="width:100px;">
+            </p>
+
+            <h2>⋆⑅˚₊Actors⋆⑅˚₊</h2>
+            <p>
+                <img src="sources-pics/nicholas.png" style="width:100px;">
+                <img src="sources-pics/hugh.png" style="width:100px;">
+            </p>
+
+            <h2>⋆⑅˚₊Castlevania⋆⑅˚₊</h2>
+            <p>
+                <img src="sources-pics/drac.png"style="width:100px;">
+            </p>
+
+            <h2>⋆⑅˚₊One Piece⋆⑅˚₊</h2>
+            <p>
+                <img src="sources-pics/crocs.png" style="width:100px;">
+            </p>
+
+            <p2> me lamba nasarapan</p2>
+		
+            </section>
+
+
+        </article>
+
+        <!-- ASIDE -->
+        <aside>
+		
+		<h2>°❀⋆.*ೃ࿔ೃ࿔*:･</h2>
+
+		<div class="profile-image">
+            	<img src= "sources-pics/micha.gif">
+       		</div>
+		
+		<div class="links">
+		<nav>
+
+		<ul>
+           	<td><a href="socials.html">Socials</a></td>
+		<td><a href="Dream Occupation.html">Dreaming</a></td>
+		<td><a href="wishlist.html">Wishlist</a></td>
+		<td><a href="front.html">Comeback</a></td>
+		</ul>
+		
+		</nav>
+		</div>
+		<h2>°❀⋆.*ೃ࿔ೃ࿔*:･</h2>
+
+		<!--SECTION MENU--!>
+		<section>
+
+		<h1>Food is served!!</h1>
+		
+		<div class="menu-items">		
+
+			<img src="sources-pics/bred.png" alt="Garlic">
+                	<img src="sources-pics/cheesekeyk.png" alt="Fries">
+                	<img src="sources-pics/ice cream.png" alt="Hotdog">
+                	<img src="sources-pics/ramen.gif" alt="Sandwich">
+                	<img src="sources-pics/pankeyk.png" alt="Croissant">
+                	<img src="sources-pics/sandwich.png" alt="Yum">
+
+		</div>
+
+		</section>
+		
+        </aside>
+	
+     </div>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p><strong>Live With L0ve</strong></p>
+
+        <p>
+           Made by: Anna Beatrice F. Mendoza
+	   10-IC
+        </p>
+
+    </footer>
+
+</div>
+
+</body>
+</html>

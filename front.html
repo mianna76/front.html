@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tamyaban ng mga Cute</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 30px;
+            background: #0A2943;
+            font-family: serif;
+            color: #4F2E22;
+        }
+
+        .website {
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        /* HEADER */
+        .header {
+            background: #A4B2BA;
+            border: 4px #EDE3E4;
+            border-radius: 12px;
+	    border-style: solid;
+            padding: 28px;
+            text-align: center;
+            box-shadow: 0 4px 5px rgba(0,0,0,0.15);
+        }
+
+        .h1 {
+            margin: 0 0 8px;
+            font-size: 50px;
+	    font-color:;
+        }
+
+        .p1 {
+            margin: 0;
+            font-size: 17px;
+            font-style: italic;
+	
+        }
+
+       .p {
+            margin: 0;
+            font-size: 30px;
+            font-style: italic;
+	    text-align: right;
+        }
+
+        /* ARTICLE + ASIDE */
+        .content {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 12px;
+            margin-top: 12px;
+        }
+
+        /* ARTICLE */
+        article {
+            background: #A4B2BA;
+            border: 4px #EDE3E4;
+            border-radius: 12px;
+	    border-style:solid;
+            padding: 12px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.15);
+        }
+
+        article > h2 {
+            text-align: center;
+            margin: 8px 0 12px;
+        }
+
+        /* SECTIONS */
+        section {
+            background: #576E7D;
+            border: 4px #EDE3E4;
+            border-radius: 12px;
+            padding: 22px;
+            margin-bottom: 12px;
+            text-align: center;
+	}
+
+        section:last-child {
+            margin-bottom: 0;
+        }
+
+        section h3 {
+            margin-top: 0;
+            text-align: center;
+        }
+
+  	section h1 {
+            margin-top: 0;
+            text-align: center;
+        }
+
+        section p {
+            line-height: 1.0;
+        }
+
+	.profile-image1 img {
+		width: 50%;
+		height: 100%;
+		display: block;
+		object-fit: cover;
+		align-items: center;
+		display: flex;
+		justify-content: center;
+	}
+
+	.profile-image2 img {
+		width: 90%;
+		height: 100%;
+		display: block;
+		object-fit: cover;
+		align-item: center;
+	}
+
+	.menu-items img {
+		width: 30%;
+		height: 30%;
+		align-items: center;
+		padded: 3px;
+	}
+
+        /* ASIDE */
+        aside {
+            background: #A4B2BA;
+            border: 4px solid white;
+            border-radius: 12px;
+            padding: 14px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.15);
+        }
+
+        aside h2 {
+            text-align: center;
+            margin-top: 0;
+        }
+
+        aside p {
+            line-height: 1.6;
+        }
+
+        aside ul {
+            line-height: 2;
+            padding-left: 25px;
+        }
+
+	nav a {
+		display: block;
+		margin: 7px 0;
+		padding: 12px;	
+		border: 3px groove ;
+		border-radius: 10px;s
+		background: #576E7D;
+		color: #EDE3E4;
+		box-shadow: inset 0 1px rgba(255,255,255,.9);
+		text-align: center;
+	}
+
+        /* FOOTER */
+        footer {
+            background: #A4B2BA;
+            border: 4px solid white;
+            border-radius: 12px;
+            padding: 20px;
+            margin-top: 12px;
+            text-align: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.15);
+        }
+
+        footer p {
+            margin: 5px;
+        }
+
+        /* MOBILE */
+        @media (max-width: 700px) {
+            body {
+                padding: 15px;
+            }
+
+            .content {
+                grid-template-columns: 1fr;
+            }
+
+            header h1 {
+                font-size: 28px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="website">
+
+
+    <!-- HEADER -->
+    <div class="header">
+        
+	<div class="h1">Bei's web corner</div>
+        <div class="p1">A Library of Me</div>
+	
+	<div class="p">°❀⋆.*ೃ࿔ೃ࿔*:･</div>
+	
+    </div>
+
+    <!-- ARTICLE AND ASIDE -->
+    <div class="content">
+
+        <!-- ARTICLE -->
+        <article>
+
+            <h2>Get to know me!</h2>
+
+            <!-- SECTION 1 -->
+            <section>
+                <h3>✿━━♡━━✿━━♡━━✿━━♡━━✿━━♡━━✿━━♡━━✿━━♡━━✿</h3>
+		
+		<div class="profile-image1">
+           	<img src="sources-pics/bei-gif.gif" alt="Profile picture">
+        	</div>   
+		
+                <p><strong>Name:</strong> Anna Beatrice F. Mendoza</p>
+        	<p><strong>Age:</strong> 15</p>
+        	<p><strong>Special Day:</strong> November 10, 2010</p>
+       		<p><strong>Fav Color:</strong> Maroon</p>
+       		<p><strong>Fav Song:</strong> <a href="https://youtu.be/xMHJGd3wwZk?si=0s8pWUnVDlqY8bhr">Backcburner</a><p/>
+
+            </section>
+
+            <!-- SECTION 2 -->
+
+            <section>
+                <h3>Hello!!</h3>
+
+                <p>This webpage was created by Bei as a project in the school year '26-'27 in my specialization of Computer Programming<p/>
+		
+            </section>
+
+	    <!--SECTION 3-->
+		<section>
+		
+		<h1>Why do I exist?</h1>
+		<p>This is my first webpage and I intend to use it as a library of a piece of me :3</p>
+
+		</section>
+
+	    <!--SECTION MENU--!>
+		<section>
+
+		<h1>Menu</h1>
+		
+		<div class="menu-items">		
+
+		<img src="sources-pics/garlic.png" alt="Garlic">
+                <img src="sources-pics/fri.png" alt="Fries">
+                <img src="sources-pics/hotdog.png" alt="Hotdog">
+                <img src="sources-pics/sandwich.png" alt="Sandwich">
+                <img src="sources-pics/kwaso.png" alt="Croissant">
+                <img src="sources-pics/yum.png" alt="Yum">
+
+		</div>
+
+		</section>
+	    
+        </article>
+
+        <!-- ASIDE -->
+        <aside>
+		
+		<h2>°❀⋆.*ೃ࿔ೃ࿔*:･</h2>
+
+		<div class="profile-image2">
+            	<img src= "sources-pics/losers.gif">
+       		</div>
+		
+		<div class="links">
+
+		<nav>
+
+		<ul>
+           	<td><a href="socials.html">Socials</a></td>
+		</ul>
+
+		<ul>
+		<td><a href="Dream Occupation.html">Dreaming</a></td>
+		</ul>
+
+		<ul>
+		<td><a href="wishlist.html">Wishlist</a></td>
+		</ul>
+	
+		<ul>
+		<td><a href="yummerz.html">Yummerz</a></td>
+		</ul>
+
+		</nav>
+
+		</div>
+
+		<h2>°❀⋆.*ೃ࿔ೃ࿔*:･</h2>
+
+        </aside>
+	
+     </div>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p><strong>Live With L0ve</strong></p>
+
+        <p>
+           Made by: Anna Beatrice F. Mendoza
+	   10-IC
+        </p>
+
+    </footer>
+
+</div>
+
+</body>
+</html>

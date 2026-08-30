@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My HTML5 Website</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 30px;
+            background: #0A2943;
+            font-family: Georgia, sans-serif;
+            color: #222;
+        }
+
+        .website {
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        /* HEADER */
+        header {
+            background: #A4B2BA;
+            border: 4px solid white;
+            border-radius: 12px;
+            padding: 28px;
+            text-align: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.15);
+        }
+
+        header h1 {
+            margin: 0 0 8px;
+            font-size: 36px;
+        }
+
+        header p {
+            margin: 0;
+            font-size: 17px;
+            font-style: italic;
+        }
+
+        /* ARTICLE + ASIDE */
+        .content {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 12px;
+            margin-top: 12px;
+        }
+
+        /* ARTICLE */
+        article {
+            background: #A4B2BA;
+            border: 4px solid white;
+            border-radius: 12px;
+            padding: 13px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.15);
+        }
+
+        article > h2 {
+            text-align: center;
+            margin: 8px 0 12px;
+        }
+
+        article > h3 {
+            text-align: center;
+            margin: 8px 0 12px;
+        }
+
+        /* SECTIONS */
+        section {
+            background: #576E7D;
+            border: 4px solid white;
+            border-radius: 12px;
+            padding: 12px;
+            margin-bottom: 12px;
+        }
+
+        section:last-child {
+            margin-bottom: 0;
+        }
+
+        section h2 {
+            margin-top: 0;
+            text-align: center;
+		text-align: center;
+        }
+
+        section p {
+            line-height: 1.6;
+	    text-align: center;
+        }
+
+	.Q {
+		font-size: 20px;
+	}
+
+        /* ASIDE */
+        aside {
+            background: #A4B2BA;
+            border: 4px solid white;
+            border-radius: 12px;
+            padding: 24px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.15);
+        }
+
+        aside h2 {
+            text-align: center;
+            margin-top: 0;
+        }
+
+        aside p {
+            line-height: 1.6;
+        }
+
+        aside ul {
+            line-height: 2;
+            padding-left: 25px;
+        }
+
+	nav a {
+		display: block;
+		margin: 7px 0;
+		padding: 12px;	
+		border: 3px groove ;
+		border-radius: 10px;s
+		background: #576E7D;
+		color: #EDE3E4;
+		box-shadow: inset 0 1px rgba(255,255,255,.9);
+		text-align: center;
+	}
+
+        .profile-image img {
+		width: 100%;
+		height: 100%;
+		display: block;
+		object-fit: cover;
+
+	}
+
+	.menu-items img {
+		width: 30%;
+		height: 30%;
+		align-items: center;
+		padded: 3px;
+	}
+
+        /* FOOTER */
+        footer {
+            background: #A4B2BA;
+            border: 4px solid white;
+            border-radius: 12px;
+            padding: 20px;
+            margin-top: 12px;
+            text-align: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.15);
+        }
+
+        footer p {
+            margin: 5px;
+        }
+
+        /* MOBILE */
+        @media (max-width: 700px) {
+            body {
+                padding: 15px;
+            }
+
+            .content {
+                grid-template-columns: 1fr;
+            }
+
+            header h1 {
+                font-size: 28px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="website">
+
+
+    <!-- HEADER -->
+    <header>
+        <h1>Bei's web corner</h1>
+        <p>A Library of Me</p>
+    </header>
+
+    <!-- ARTICLE AND ASIDE -->
+    <div class="content">
+
+        <!-- ARTICLE -->
+        <article>
+
+            <h2>If I had a billion dollars....</h2>
+
+ 	    <p>
+                <img src="sources-pics/uggs.png" style="width:200px;">
+                <img src="sources-pics/ferretp.png" style="width:200px;">
+                <img src="sources-pics/pen.png" style="width:200px;">
+   		<img src="sources-pics/sewing.png" style="width:200px;">
+		<img src="sources-pics/puma.png" style="width:200px;">
+            </p>
+
+		<h3>I WANT A BILLION DOLLARS!@!#@!@!@!#@!!!</h3>
+		
+            <!-- SECTION 1 -->
+            <section>
+		<div class="Q">
+
+                <h2>What would <b>you</b> buy?</h2>
+		
+       		<p></p>
+			
+			
+		</div>
+            </section>
+
+        </article>
+
+        <!-- ASIDE -->
+        <aside>
+		
+		<h2>°❀⋆.*ೃ࿔ೃ࿔*:･</h2>
+
+		<div class="profile-image">
+            	<img src= "sources-pics/losers.gif">
+       		</div>
+		
+		<div class="links">
+			
+		<nav>
+
+		<ul>
+		<td><a href="socials.html">Socials</a></td>
+		<td><a href="Dream Occupation.html">Dreaming</a></td>
+		<td><a href="Yummerz.html">Yummerz</a></td>
+		<td><a href="front.html">Comeback</a></td>
+		</ul>
+		
+		</nav>		
+
+		</div>
+		
+		<h2>°❀⋆.*ೃ࿔ೃ࿔*:･</h2>
+
+		<!--SECTION MENU--!>
+		<section>
+
+		<h1></h1>
+		
+		<div class="menu-items">		
+
+		<h1>Grinding the coffee beans...</h1>
+
+		</div>
+
+		</section>
+		
+        </aside>
+	
+     </div>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p><strong>Live With L0ve</strong></p>
+
+        <p>
+           Made by: Anna Beatrice F. Mendoza
+	   10-IC
+        </p>
+
+    </footer>
+
+</div>
+
+</body>
+</html>
